@@ -31,6 +31,9 @@ Prints the truth table of a boolean expression(s). If none are provided, the use
   - `--false-colour`, `--false-color` `<false-colour>` Colour to use for false values in the truth table. [default: red]  (possible values: 16 ANSI colours, hex string, rgb string)
 
 
+### Screenshot
+![Sample screenshot of a truth table output](https://github.com/tomc128/boolean-expression-parser/blob/main/docs/sample-screenshot.png?raw=true)
+
 
 ## Notation conversion
 Converts a boolean expression(s) to postfix notation. If none are provided, the user will be prompted to enter them.
