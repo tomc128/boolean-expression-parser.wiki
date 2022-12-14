@@ -2,6 +2,9 @@
 `BooleanExpressionParser.CLI` is the project home to the command line interface. It uses `System.CommandLine` for argument parsing and `Spectre.Console` for coloured output. It relies upon `BooleanExpressionParser` for functionality.
 
 
+## Status
+The CLI is mostly feature-complete. So far, it implements truth table generation and notation conversion. Single value evaluation will come eventually.
+
 
 ## Base command
 `./BooleanExpressionParser [command] [options]`
