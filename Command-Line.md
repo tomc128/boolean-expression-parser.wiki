@@ -6,7 +6,7 @@
 ## Base command
 `./BooleanExpressionParser [command] [options]`
 
-### Options: <!-- omit in toc -->
+### Options
   - `-o`, `--output`, `--output-type` `<Basic|Display>` The output type to use.
 
 
@@ -14,11 +14,13 @@
 ## Truth table generation
 Prints the truth table of a boolean expression(s). If none are provided, the user will be prompted to enter them.
 
-### Usage: <!-- omit in toc -->
+### Usage
   `./BooleanExpressionParser table [<expression(s)>...] [options]`
-### Arguments: <!-- omit in toc -->
+
+### Arguments
   - `<expression(s)>` The boolean expression(s) to evaluate.
-### Options: <!-- omit in toc -->
+
+### Options
   - `-t`, `--true` `<true>` Character to use for true values in the truth table. [default: 1]
   - `-f`, `--false` `<false>` Character to use for false values in the truth table. [default: 0]
   - `-c`, `--colour-mode`, `--color-mode` `<Background|Foreground|None>` Colour mode to use for the truth table. [default: Foreground]  (possible values: [Ff]oreground, [Bb]ackground, [Nn]one)
@@ -30,9 +32,10 @@ Prints the truth table of a boolean expression(s). If none are provided, the use
 ## Notation conversion
 Converts a boolean expression(s) to postfix notation. If none are provided, the user will be prompted to enter them.
 
-### Usage: <!-- omit in toc -->
+### Usage
 `./BooleanExpressionParser convert [<expression(s)>...] [options]`
-### Arguments: <!-- omit in toc -->
+
+### Arguments
   - `<expression(s)>` The boolean expression(s) to convert
 
 
