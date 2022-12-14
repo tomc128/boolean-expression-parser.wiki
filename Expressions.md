@@ -13,6 +13,10 @@ Currently, 8 operators are supported.
 Aliases can be used interchangeably in the same expression.
 
 
+## Brackets
+Of course, you can use brackets to group expressions. Every type of bracket can be used, which may help distinguish groupings: `()` `[]` `{}`.
+
+
 ## Variables
 Any characters in an expression which aren't operators or brackets are considered variables. Variables can be any length, this allows for numbered variables (i.e., `D_0`).
 
